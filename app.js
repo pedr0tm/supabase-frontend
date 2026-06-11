@@ -1,4 +1,4 @@
-const BASE_URL = 'http://3.236.203.172:3000';
+const BASE_URL = 'http://18.209.47.73:3000';
 
 // DOM references
 const productList       = document.querySelector('#products');
